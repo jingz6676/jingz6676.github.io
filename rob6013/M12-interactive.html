@@ -1016,7 +1016,7 @@ window.drawFlowFigure=function(id,kind,page){
 <section class="slide" data-part="IV" id="m12p03">
 <p class="eyebrow">Recap</p>
 <h2>Flow Matching and VLA</h2><p class="sub">Three results return</p>
-<div class="cols w5050"><div class="m12copy"><p>ODE: a velocity field plus an initial state determine a trajectory under stated conditions.</p><p>Squared error: conditional means minimize risk.</p><p>Conditioning: fix the observation when sampling.</p></div><figure><canvas id="m12p03c" width="560" height="320" role="img" aria-label="Three results return: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p03c","recall",3);</script></div><p class="cite"><a href="https://www.deeplearningbook.org/contents/prob.html">Goodfellow et al., §3.8; current prerequisite links below</a></p><p class="m12-prereq">Recall: <a href="L07.html#22">Lecture 7, p22: Euler</a> · <a href="L11.html#5">Lecture 11, pp5,34: conditional mean under squared loss</a> · <a href="L08.html#35">Lecture 8, pp35–36: conditioning</a></p>
+<div class="cols w5050"><div class="m12copy"><p>ODE: a velocity field plus an initial state determine a trajectory under stated conditions.</p><p>Squared error: conditional means minimize risk.</p><p>Conditioning: fix the observation when sampling.</p></div><figure><canvas id="m12p03c" width="560" height="320" role="img" aria-label="Three results return: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p03c","recall",3);</script></div><p class="cite"><a href="https://www.deeplearningbook.org/contents/prob.html">Goodfellow et al., §3.8; current prerequisite links below</a></p><p class="m12-prereq">Recall: <a href="M7-interactive.html#22">Lecture 7, p22: Euler</a> · <a href="M11-interactive.html#5">Lecture 11, pp5,34: conditional mean under squared loss</a> · <a href="M8-interactive.html#35">Lecture 8, pp35–36: conditioning</a></p>
 </section>
 
 <!-- ==================== 4 ==================== -->
@@ -1444,7 +1444,7 @@ window.drawFlowFigure=function(id,kind,page){
 <section class="slide has-worked-solutions" data-part="IV" id="m12p39">
 <p class="eyebrow you" data-min="1.25">Exercise</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">What remains fixed while sampling?</p>
-<div class="worked-question"><p class="q">$dx_\tau/d\tau=v_\theta(x_\tau,\tau,c)$; draw $x_0$ once. The condition $c$ is one observation.</p><ol class="opts one"><li><i>A</i><span>Optimize θ at every flow step.</span></li><li><i>B</i><span>Hold θ and c fixed; update x and τ.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Replace x with fresh noise every step.</span></li></ol></div><div class="worked-solutions">
+<div class="worked-question"><p class="q">$dx_\tau/d\tau=v_\theta(x_\tau,\tau,c)$; draw $x_0$ once. The condition $c$ is one observation; $\theta$ denotes trained field parameters.</p><ol class="opts one"><li><i>A</i><span>Optimize θ at every flow step.</span></li><li><i>B</i><span>Hold θ and c fixed; update x and τ.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Replace x with fresh noise every step.</span></li></ol></div><div class="worked-solutions">
 <div class="worked-panel step" data-step="1" data-solution-page="1" aria-label="Solution 1 of 1">
 <p class="worked-progress">Solution 1 / 1</p>
 <h3>Read the differential equation</h3>
@@ -1455,21 +1455,21 @@ window.drawFlowFigure=function(id,kind,page){
 <li>The initial draw supplies randomness even with deterministic integration.</li>
 </ol></div>
 <span class="worked-finish step" data-step="2" aria-hidden="true"></span>
-</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2; course ODE examples</a></p>
 </section>
 
 <!-- ==================== 40 ==================== -->
 <section class="slide" data-part="IV" id="m12p40">
 <p class="eyebrow">Recap</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">Euler multiplies velocity by a step size</p>
-<div class="cols w5050"><div class="m12copy"><p class="m12-definition">Forward Euler advances a state using the rate at the beginning of the step.</p><div class="eq">$$x_{j+1}=x_j+h\,v_\theta(x_j,\tau_j,c),\quad \tau_{j+1}=\tau_j+h$$</div><dl class="gloss"><dt>where</dt><dd>$j$: numerical step index; $h&gt;0$: step size; $τ_0=0$, $Nh=1$.</dd></dl></div><figure><canvas id="m12p40c" width="560" height="320" role="img" aria-label="Euler multiplies velocity by a step size: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p40c","euler",40);</script></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="cols w5050"><div class="m12copy"><p class="m12-definition">Forward Euler advances a state using the rate at the beginning of the step.</p><div class="eq">$$x_{j+1}=x_j+h\,v_\theta(x_j,\tau_j,c),\quad \tau_{j+1}=\tau_j+h$$</div><dl class="gloss"><dt>where</dt><dd>$j$: step index; $h=1/N$: step size for $N$ equal steps; $c$: fixed condition; $\tau_0=0$.</dd></dl></div><figure><canvas id="m12p40c" width="560" height="320" role="img" aria-label="Euler multiplies velocity by a step size: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p40c","euler",40);</script></div><p class="cite"><a href="M7-interactive.html#22">Lecture 7, p22: Euler</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 41 ==================== -->
 <section class="slide" data-part="IV" id="m12p41">
 <p class="eyebrow">Example</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">Worked example: two Euler steps</p>
-<div class="ex"><div class="m12-derivation"><div class="eq">$$\begin{gathered}v(x,\tau)=x,\quad x_0=1,\quad h=\tfrac12 \\[6pt] x_1=1+\tfrac12(1)=1.5 \\[6pt] x_2=1.5+\tfrac12(1.5)=2.25 \\[6pt] x(1)=e\approx2.71828\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$x_j$: numerical state; exact solution $x(\tau)=e^\tau$.</dd></dl></div></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="ex"><div class="m12-derivation"><div class="eq">$$\begin{gathered}v(x,\tau)=x,\quad x_0=1,\quad h=\tfrac12 \\[6pt] x_1=1+\tfrac12(1)=1.5 \\[6pt] x_2=1.5+\tfrac12(1.5)=2.25 \\[6pt] x(1)=e\approx2.71828\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$x_j$: numerical state; exact solution $x(\tau)=e^\tau$.</dd></dl></div></div><p class="cite"><a href="M7-interactive.html#22">Lecture 7, p22: Euler</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 42 ==================== -->
@@ -1494,21 +1494,21 @@ window.drawFlowFigure=function(id,kind,page){
 <li>B is exact here, not two-step forward Euler. C uses right-end rates.</li>
 </ol></div>
 <span class="worked-finish step" data-step="3" aria-hidden="true"></span>
-</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+</div><p class="cite"><a href="M7-interactive.html#22">Lecture 7, p22: Euler</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 43 ==================== -->
 <section class="slide" data-part="IV" id="m12p43">
 <p class="eyebrow">Derivation</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">A midpoint estimate improves the local rate</p>
-<div class="m12-derivation"><p class="m12-definition">Explicit midpoint uses a trial half-step to estimate the rate for a full step.</p><div class="eq">$$\begin{gathered}k_1=v(x_j,\tau_j),\qquad x_{\rm trial}=x_j+\tfrac h2 k_1 \\[6pt] k_2=v(x_{\rm trial},\tau_j+\tfrac h2) \\[6pt] x_{j+1}=x_j+hk_2\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$k_1,k_2$: rates; $x_j+(h/2)k_1$: trial midpoint state; condition $c$ held fixed.</dd></dl></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="m12-derivation"><p class="m12-definition">Explicit midpoint uses a trial half-step to estimate the rate for a full step.</p><div class="eq">$$\begin{gathered}k_1=v(x_j,\tau_j,c),\qquad x_{\rm trial}=x_j+\tfrac h2 k_1 \\[6pt] k_2=v(x_{\rm trial},\tau_j+\tfrac h2,c) \\[6pt] x_{j+1}=x_j+hk_2\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$k_1,k_2$: rates; $x_j+(h/2)k_1$: trial midpoint state; condition $c$ held fixed.</dd></dl></div><p class="cite"><a href="M7-interactive.html#33">Lecture 7, pp33–34: midpoint</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 44 ==================== -->
 <section class="slide" data-part="IV" id="m12p44">
 <p class="eyebrow">Example</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">Worked example: midpoint on the same field</p>
-<div class="ex"><div class="m12-derivation"><div class="eq">$$\begin{gathered}v(x,\tau)=x,\quad x_0=1,\quad h=\tfrac12 \\[6pt] k_1=1,\quad x_{\rm trial}=1+.25(1)=1.25,\quad k_2=1.25 \\[6pt] x_1=1+.5(1.25)=1.625 \\[6pt] x_2=(1+h+h^2/2)^2=1.625^2=2.640625\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$k_1,k_2$: rates; each accepted step uses $x_{j+1}=x_j+hk_2$.</dd></dl><canvas class="m12-mini" id="m12p44mini" width="1100" height="145" role="img" aria-label="Midpoint trial and accepted update from the original start"></canvas><script>drawFlowFigure("m12p44mini","midpoint_construction",44);</script></div></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="ex"><div class="m12-derivation"><div class="eq">$$\begin{gathered}v(x,\tau)=x,\quad x_0=1,\quad h=\tfrac12 \\[6pt] k_1=1,\quad x_{\rm trial}=1+.25(1)=1.25,\quad k_2=1.25 \\[6pt] x_1=1+.5(1.25)=1.625 \\[6pt] x_2=(1+h+h^2/2)^2=1.625^2=2.640625\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$k_1,k_2$: rates; each accepted step uses $x_{j+1}=x_j+hk_2$.</dd></dl><canvas class="m12-mini" id="m12p44mini" width="1100" height="145" role="img" aria-label="Midpoint trial and accepted update from the original start"></canvas><script>drawFlowFigure("m12p44mini","midpoint_construction",44);</script></div></div><p class="cite"><a href="M7-interactive.html#33">Lecture 7, pp33–34: midpoint</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 45 ==================== -->
@@ -1526,21 +1526,21 @@ window.drawFlowFigure=function(id,kind,page){
 <li>A uses the full budget. B needs 16 midpoint calls; C needs assumptions and an error comparison.</li>
 </ol></div>
 <span class="worked-finish step" data-step="2" aria-hidden="true"></span>
-</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+</div><p class="cite"><a href="M7-interactive.html#33">Lecture 7, pp33–34: midpoint</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2</a></p>
 </section>
 
 <!-- ==================== 46 ==================== -->
 <section class="slide" data-part="IV" id="m12p46">
 <p class="eyebrow">Diagnostic</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">Different errors need different repairs</p>
-<div class="cols w5050"><div class="m12copy"><p>Field error: $v_\theta$ differs from the ideal marginal field $m=\E[U\mid x,\tau,c]$.</p><p>Solver error: finite steps approximate that learned ODE.</p><p>Execution error: robot dynamics differ from assumptions.</p></div><figure><canvas id="m12p46c" width="560" height="320" role="img" aria-label="Different errors need different repairs: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p46c","errors",46);</script></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="cols w5050"><div class="m12copy"><p>Field error: $v_\theta$ differs from the ideal marginal field $m=\E[U\mid x,\tau,c]$.</p><p>Solver error: finite steps approximate that learned ODE.</p><p>Execution error: robot dynamics differ from assumptions.</p></div><figure><canvas id="m12p46c" width="560" height="320" role="img" aria-label="Different errors need different repairs: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p46c","errors",46);</script></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2; course ODE examples</a></p>
 </section>
 
 <!-- ==================== 47 ==================== -->
 <section class="slide" data-part="IV" id="m12p47">
 <p class="eyebrow">Interpretation</p>
 <h2>Sampling the Learned Flow</h2><p class="sub">Random starts preserve sample diversity</p>
-<div class="cols w5050"><div class="m12copy"><div class="eq">$$X_0\sim p_0,\qquad X_1=\phi_1(X_0;c)$$</div><dl class="gloss"><dt>where</dt><dd>$c$: fixed observation; $\phi_1$: deterministic learned flow map for that condition.</dd></dl></div><figure><canvas id="m12p47c" width="560" height="320" role="img" aria-label="Random starts preserve sample diversity: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p47c","cloud",47);</script></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+<div class="cols w5050"><div class="m12copy"><div class="eq">$$X_0\sim p_0,\qquad X_1=\phi_1(X_0;c)$$</div><dl class="gloss"><dt>where</dt><dd>$c$: fixed observation; $\phi_1$: deterministic learned flow map for that condition.</dd></dl></div><figure><canvas id="m12p47c" width="560" height="320" role="img" aria-label="Random starts preserve sample diversity: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p47c","cloud",47);</script></div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2; course ODE examples</a></p>
 </section>
 
 <!-- ==================== 48 ==================== -->
@@ -1558,7 +1558,7 @@ window.drawFlowFigure=function(id,kind,page){
 <li>B changes both the sign and time argument. A misses the sign; C generally uses the wrong time.</li>
 </ol></div>
 <span class="worked-finish step" data-step="2" aria-hidden="true"></span>
-</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lecture 7, p22 and pp33–34; Lipman et al., §2</a></p>
+</div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §2; course ODE examples</a></p>
 </section>
 
 <!-- ==================== 49 ==================== -->
@@ -1611,7 +1611,7 @@ window.drawFlowFigure=function(id,kind,page){
 <section class="slide has-worked-solutions" data-part="IV" id="m12p53">
 <p class="eyebrow you" data-min="1.25">Exercise</p>
 <h2>Pairing and Optimal Transport</h2><p class="sub">Are learned trajectories necessarily straight?</p>
-<div class="worked-question"><p class="q">Training paths are straight. The learned field is $v^*(x,\tau)=\mathbb E[U\mid x,\tau]$.</p><ol class="opts one"><li><i>A</i><span>Yes, every generated path is one training segment.</span></li><li><i>B</i><span>No; the conditional average can vary along a path.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Every learned path must cross another path.</span></li></ol></div><div class="worked-solutions">
+<div class="worked-question"><p class="q">Training paths are straight. The learned field is $v^*(x,\tau)=\mathbb E[U\mid x,\tau]$. $U$: velocity label from a paired training path.</p><ol class="opts one"><li><i>A</i><span>Yes, every generated path is one training segment.</span></li><li><i>B</i><span>No; the conditional average can vary along a path.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Every learned path must cross another path.</span></li></ol></div><div class="worked-solutions">
 <div class="worked-panel step" data-step="1" data-solution-page="1" aria-label="Solution 1 of 1">
 <p class="worked-progress">Solution 1 / 1</p>
 <h3>Track the field along the generated state</h3>
@@ -1619,7 +1619,7 @@ window.drawFlowFigure=function(id,kind,page){
 <ol class="worked-lines">
 <li>As x and τ change, the compatible hidden endpoint pairs can change.</li>
 <li>Their conditional average can therefore change direction along a generated trajectory.</li>
-<li>B is correct. A confuses paired paths with the learned flow; C contradicts uniqueness for a regular ODE.</li>
+<li>B is correct. A confuses paired paths with the learned flow. C is unsupported: distinct solutions of a regular ODE cannot meet at the same state and generation time, though their spatial traces may cross at different times.</li>
 </ol></div>
 <span class="worked-finish step" data-step="2" aria-hidden="true"></span>
 </div><p class="cite"><a href="https://arxiv.org/html/2210.02747v2">Lipman et al., §3.1, Eq. (8)</a></p>
@@ -1665,7 +1665,7 @@ window.drawFlowFigure=function(id,kind,page){
 <section class="slide" data-part="IV" id="m12p56">
 <p class="eyebrow">Definition</p>
 <h2>The Bridge to Diffusion</h2><p class="sub">A Gaussian path can use different schedules</p>
-<div class="cols w5050"><div class="m12copy"><p class="m12-definition">A Gaussian path mixes scaled data and noise; its score is the gradient of log density.</p><p>Lecture 11 predicted noise $\varepsilon$ (or score); here we predict velocity $v$.</p><div class="eq">$$X_\tau=\alpha(\tau)Y+\sigma(\tau)\varepsilon$$</div><dl class="gloss"><dt>where</dt><dd>$Y$: data vector; $\varepsilon\sim\mathcal N(0,I)$ independent; $\alpha,\sigma$: differentiable scalars.</dd></dl></div><figure><canvas id="m12p56c" width="560" height="320" role="img" aria-label="A Gaussian path can use different schedules: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p56c","schedule",56);</script></div><p class="cite"><a href="L11.html#16">Lecture 11: noisy-state and score visuals</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., Gaussian paths</a></p>
+<div class="cols w5050"><div class="m12copy"><p class="m12-definition">A Gaussian path mixes scaled data and noise; its score is the gradient of log density.</p><p>Lecture 11 predicted noise $\varepsilon$ and derived a score; here we predict velocity $v$.</p><div class="eq">$$X_\tau=\alpha(\tau)Y+\sigma(\tau)\varepsilon$$</div><dl class="gloss"><dt>where</dt><dd>$Y$: data vector; $\varepsilon\sim\mathcal N(0,I)$ independent; $\alpha,\sigma$: differentiable scalars.</dd></dl></div><figure><canvas id="m12p56c" width="560" height="320" role="img" aria-label="A Gaussian path can use different schedules: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p56c","schedule",56);</script></div><p class="cite"><a href="M11-interactive.html#16">Lecture 11: noisy-state visual</a> · <a href="https://arxiv.org/html/2210.02747v2">Lipman et al., Gaussian paths</a></p>
 </section>
 
 <!-- ==================== 57 ==================== -->
@@ -1736,7 +1736,7 @@ window.drawFlowFigure=function(id,kind,page){
 <section class="slide" data-part="IV" id="m12p62">
 <p class="eyebrow">Definition</p>
 <h2>Vision-Language-Action Models</h2><p class="sub">An action chunk is one generated vector</p>
-<div class="cols w5050"><div class="m12copy"><p class="m12-definition">An action chunk stacks several successive action vectors into one generated vector.</p><div class="eq">$$A_k=\operatorname{vec}(a_k,\ldots,a_{k+H-1})\in\mathbb R^{Hd_a}$$</div><dl class="gloss"><dt>where</dt><dd>$k$: robot step; $H$: chunk length; $a_k\in\mathbb R^{d_a}$: one action. $\operatorname{vec}$ stacks actions in time order.</dd></dl></div><figure><canvas id="m12p62c" width="560" height="320" role="img" aria-label="An action chunk is one generated vector: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p62c","chunk",62);</script></div><p class="cite"><a href="L11.html#67">Lecture 11: action-chunk timeline</a> · <a href="https://arxiv.org/html/2410.24164v4">π₀, §IV</a></p>
+<div class="cols w5050"><div class="m12copy"><p class="m12-definition">An action chunk stacks several successive action vectors into one generated vector.</p><div class="eq">$$A_k=\operatorname{vec}(a_k,\ldots,a_{k+H-1})\in\mathbb R^{Hd_a}$$</div><dl class="gloss"><dt>where</dt><dd>$k$: robot step; $H$: chunk length; $a_k\in\mathbb R^{d_a}$: one action. $\operatorname{vec}$ stacks actions in time order.</dd></dl></div><figure><canvas id="m12p62c" width="560" height="320" role="img" aria-label="An action chunk is one generated vector: mathematical illustration"></canvas></figure><script>drawFlowFigure("m12p62c","chunk",62);</script></div><p class="cite"><a href="M11-interactive.html#67">Lecture 11: action-chunk timeline</a> · <a href="https://arxiv.org/html/2410.24164v4">π₀, §IV</a></p>
 </section>
 
 <!-- ==================== 63 ==================== -->
@@ -1813,21 +1813,21 @@ window.drawFlowFigure=function(id,kind,page){
 <!-- ==================== 69 ==================== -->
 <section class="slide" data-part="IV" id="m12p69">
 <p class="eyebrow">Definition</p>
-<h2>Vision-Language-Action Models</h2><p class="sub">Two losses, two outputs</p>
-<div class="m12-derivation"><p class="m12-definition">Cross-entropy penalizes unlikely target tokens.</p><div class="eq">$$\begin{gathered}L=L_{\rm token}+\lambda L_{\rm flow} \\[6pt] L_{\rm token}=-\log p_\theta(y\mid\text{context}) \\[6pt] L_{\rm flow}=\E\|v_\theta(Z_s,s,c)-U_s\|^2\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$y$: target token; context: $c$, prior tokens; $Z_s=(1-s)A+s\varepsilon$; $U_s=\varepsilon-A$; $s:1\to0$; $\lambda&gt;0$: weight.</dd></dl></div><p class="cite"><a href="https://arxiv.org/html/2504.16054v1">π₀.₅ §IV-B: schematic loss</a> · <a href="https://github.com/Physical-Intelligence/openpi/blob/554657524f65b2fb8bd8e7888937b792200fc46d/src/openpi/models/pi0.py">openpi 5546575: clock and sign</a></p>
+<h2>Vision-Language-Action Models</h2><p class="sub">Token and flow losses</p>
+<div class="m12-derivation"><p class="m12-definition">Token loss is −log probability of target y.</p><div class="eq">$$\begin{gathered}L=L_t+\lambda L_f \\[6pt] L_t=-\log p_\theta(y\mid\text{context}) \\[6pt] L_f=\E\|v_\theta(Z_s,s,c)-U_s\|^2\end{gathered}$$</div><dl class="gloss"><dt>where</dt><dd>$L_t,L_f$: token/flow; $y$: token; context: $c$ + past tokens; $Z_s$: noisy actions; $U_s$: noise−action rate; train $s\in(0,1)$, sample $1\to0$; $\lambda&gt;0$: weight.</dd></dl></div><p class="cite"><a href="https://arxiv.org/html/2504.16054v1">π₀.₅ §IV-B: schematic loss</a> · <a href="https://github.com/Physical-Intelligence/openpi/blob/554657524f65b2fb8bd8e7888937b792200fc46d/src/openpi/models/pi0.py">openpi 5546575: clock and sign</a></p>
 </section>
 
 <!-- ==================== 70 ==================== -->
 <section class="slide has-worked-solutions" data-part="IV" id="m12p70">
 <p class="eyebrow you" data-min="1.25">Exercise</p>
 <h2>Vision-Language-Action Models</h2><p class="sub">What follows from a richer training mixture?</p>
-<div class="worked-question"><p class="q">A VLA receives additional image-language and robot examples. Its low-level action model still uses flow matching.</p><ol class="opts one"><li><i>A</i><span>The ODE becomes physical robot dynamics.</span></li><li><i>B</i><span>Representation learning changes; the flow objective can remain.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Generalization is guaranteed for every new home.</span></li></ol></div><div class="worked-solutions">
+<div class="worked-question"><p class="q">π₀.₅ adds image-language and robot examples during pre-training. What can we conclude about its action model and success in new settings?</p><ol class="opts one"><li><i>A</i><span>The ODE becomes physical robot dynamics.</span></li><li><i>B</i><span>Representations may change; action flow training can remain, while success needs evaluation.</span><b class="ok step" data-step="2">✓</b></li><li><i>C</i><span>Generalization is guaranteed for every new home.</span></li></ol></div><div class="worked-solutions">
 <div class="worked-panel step" data-step="1" data-solution-page="1" aria-label="Solution 1 of 1">
 <p class="worked-progress">Solution 1 / 1</p>
 <h3>Separate the mathematical objective from evidence</h3>
 <p class="worked-variables">VLA: vision-language-action model; ODE: numerical action-generation flow.</p>
 <ol class="worked-lines">
-<li>Additional data changes the learned representation and parameters.</li>
+<li>Additional data may change the learned representation and parameters.</li>
 <li>It does not redefine generation time as physical time or prove every new task succeeds.</li>
 <li>B follows. A confuses the two systems; C overstates empirical evidence.</li>
 </ol></div>
