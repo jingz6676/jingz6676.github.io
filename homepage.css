@@ -51,6 +51,7 @@ section { margin: 0 0 58px; }
 #pub-defter video, #pub-fire video { aspect-ratio: 1 / 1; object-fit: cover; }
 #pub-defter video { object-position: 70% center; }
 #pub-fire video { object-position: 65% center; }
+#pub-moca img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
 #pub-wanderland video { aspect-ratio: 16 / 9; }
 .publication h3 { font-size: 17px; margin-bottom: 8px; }
 .publication h3 a { color: var(--ink); }

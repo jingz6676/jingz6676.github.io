@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jing Zhang | Robotics &amp; Self-Improving Robots</title>
   <meta name="author" content="Jing Zhang">
-  <meta name="description" content="Jing Zhang, Faculty Fellow at NYU CREO. Robotics research in multimodal perception, assembly reasoning, and robot learning, toward self-improving robots.">
+  <meta name="description" content="Jing Zhang, Faculty Fellow at NYU CREO. Research in assembly reasoning, dexterous tool use, and skill adaptation toward robots that build and repair.">
   <meta property="og:title" content="Jing Zhang | Self-Improving Robots">
-  <meta property="og:description" content="Robot perception, assembly reasoning, and learning through physical interaction. Faculty Fellow at NYU CREO.">
+  <meta property="og:description" content="Assembly reasoning, dexterous tool use, and adaptation toward robots that build and repair. Faculty Fellow at NYU CREO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jingz6676.github.io/">
   <meta property="og:image" content="https://jingz6676.github.io/images/portrait4.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://jingz6676.github.io/">
   <link rel="icon" href="images/favicon/ballerina.ico">
-  <link rel="stylesheet" href="homepage.css?v=20261207-square-videos">
+  <link rel="stylesheet" href="homepage.css?v=20261207-research">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,9 +31,9 @@
         <p class="eyebrow">Robotics · NYU CREO</p>
         <h1 id="name">Jing Zhang <span lang="zh">张婧</span></h1>
         <p class="research-title">Self-Improving Robots</p>
-        <p class="research-subtitle">Perception, assembly, and learning through physical interaction.</p>
-        <p>I am a Faculty Fellow at <a href="https://robotics.engineering.nyu.edu/author/jing-zhang/">NYU’s Center for Robotics and Embodied Intelligence (CREO)</a>. My research brings together robot learning, multimodal perception, and assembly reasoning.</p>
-        <p>My long-term goal is to develop <strong>robots that can assemble, test, and improve robotic systems</strong>. My current work develops foundations for this vision through vision and touch, reasoning about incomplete 3D structures, and learning to interact with the physical world.</p>
+        <p class="research-subtitle">Assembly, dexterous tool use, and adaptation.</p>
+        <p>I am a Faculty Fellow at <a href="https://robotics.engineering.nyu.edu/author/jing-zhang/">NYU’s Center for Robotics and Embodied Intelligence (CREO)</a>. My research focuses on assembly and dexterous manipulation: reasoning about how parts fit together, learning to use tools, and recovering skills when a robot’s capabilities change.</p>
+        <p>I aim to connect these capabilities in a cycle where robots build tools, learn to use them, and use those tools to make new assembly tasks possible. My long-term goal is <strong>robots that build and repair robotic systems</strong>, improving their tools and skills across successive builds.</p>
         <p class="job-market">I am on the faculty job market in robotics and embodied AI.</p>
         <div class="profile-links" aria-label="Contact and profiles">
           <a href="mailto:z.jing@nyu.edu">Email</a>
@@ -52,26 +52,26 @@
     </section>
 
     <section id="research" class="vision" aria-labelledby="vision-title">
-      <div class="section-heading"><h2 id="vision-title">Toward Self-Improving Robots</h2><span class="section-note">Research vision</span></div>
-      <p class="section-intro">How can robots build better robots? I aim to connect understanding parts, physical assembly, and functional testing, so that the outcomes of one iteration guide the next.</p>
+      <div class="section-heading"><h2 id="vision-title">Toward Self-Improving Robots</h2><span class="section-note">Current research &amp; future directions</span></div>
+      <p class="section-intro">How can robots use what they can build today to expand what they can build tomorrow? My current work develops structural reasoning and dexterous skills; I aim to connect them through physical execution.</p>
       <ol class="vision-steps">
-        <li><span class="step-label">01 · Current foundations</span><h3>Understand parts</h3><p>Combine multimodal perception with reasoning about incomplete shapes and their relationships.</p><a href="#pub-fusionsense">Perception</a><span class="link-divider"> / </span><a href="#pub-crag">Assembly reasoning</a></li>
-        <li><span class="step-label">02 · Future direction</span><h3>Assemble robots</h3><p>Turn structural reasoning into physical skills for manipulating parts, assembling systems, and recovering from errors.</p></li>
-        <li><span class="step-label">03 · Long-term goal</span><h3>Test and improve</h3><p>Use functional tests to improve designs, assembly strategies, and control policies across successive iterations.</p></li>
+        <li><span class="step-label">01 · Current research</span><h3>Reason about assemblies</h3><p>Infer how unfamiliar parts fit together and what is missing, using geometric evidence and generative models.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
+        <li><span class="step-label">02 · Current research</span><h3>Learn and recover tool-use skills</h3><p>Learn functional tool grasps and recover dexterous skills when hardware failures change a robot’s capabilities.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
+        <li><span class="step-label">03 · Future direction</span><h3>Expand what robots can build</h3><p>Connect tool assembly, skill learning, and functional testing so each new capability enables further construction and repair.</p></li>
       </ol>
-      <p class="feedback-note">The loop: understand → assemble → test → improve → build again.</p>
+      <p class="feedback-note">The goal: physical feedback guides when to gather evidence, revise an assembly, or adapt a skill.</p>
     </section>
 
     <section id="publications" aria-labelledby="publications-title">
       <div class="section-heading"><h2 id="publications-title">Selected Publications</h2><a class="section-note" href="https://scholar.google.com/citations?user=fRGFTaEAAAAJ&amp;hl=en">Full list on Google Scholar ↗</a></div>
-      <p class="publication-legend"><sup>*</sup> and <sup>&Dagger;</sup> mark separate groups of equal contribution. <sup>&dagger;</sup> Corresponding author.</p>
+      <p class="publication-legend">Authors with the same <sup>*</sup> or <sup>&Dagger;</sup> symbol contributed equally. <sup>&dagger;</sup> Corresponding author.</p>
       <article class="publication" id="pub-defter">
         <div class="publication-media"><a href="https://jingz6676.github.io/defter-website/" aria-label="Explore Self-Improving Dexterous Manipulation under Hardware Failures"><video autoplay loop muted playsinline preload="metadata" poster="https://jingz6676.github.io/defter-website/assets/hero-scroll-20261207/lead-desktop.jpg" aria-label="DEFTer robotic hand using scissors with restricted thumb motion" width="240"><source src="https://jingz6676.github.io/defter-website/assets/hero-scroll-20261207/lead-desktop.mp4" type="video/mp4"></video></a></div>
         <div class="publication-copy">
           <p class="paper-meta">In submission · 2026<span class="topic">Dexterous manipulation</span></p>
           <h3><a href="https://jingz6676.github.io/defter-website/">Self-Improving Dexterous Manipulation under Hardware Failures</a></h3>
           <p class="authors"><strong>Jing Zhang</strong><sup>*</sup>, Tao Sun<sup>*</sup>, Minghao Wang, Jianhao Zheng, Ludovic Righetti, Chen Feng, Iro Armeni, Shuran Song</p>
-          <p class="paper-summary">DEFTer recovers dexterous skills under hardware failures through iterative updates to retargeting and sampling.</p>
+          <p class="paper-summary">Recovering dexterous tool-use skills after hardware failures by using execution feedback to improve how the robot learns.</p>
           <div class="paper-links"><a href="https://jingz6676.github.io/defter-website/">Project</a></div>
         </div>
       </article>
@@ -81,8 +81,18 @@
           <p class="paper-meta">In submission · 2026<span class="topic">Dexterous manipulation</span></p>
           <h3><a href="https://jingz6676.github.io/fire-webpage/">Functional In-hand Reorientation</a></h3>
           <p class="authors">Sihang Li, Jiashu Yu, Yuhao Gao, Shengtao Yao, Yining Zheng, Boyuan An, Hongyi Chen, Zeyu Jiang, Jitendra Malik, Haozhi Qi<sup>&dagger;</sup>, Chen Feng<sup>&dagger;</sup>, <strong>Jing Zhang</strong><sup>&dagger;</sup></p>
-          <p class="paper-summary">FIRE learns from human demonstrations to reorient held tools into functional grasps with a unified policy.</p>
+          <p class="paper-summary">Learning to reorient held tools into functional grasps with a unified policy that transfers from simulation to a real robot.</p>
           <div class="paper-links"><a href="https://jingz6676.github.io/fire-webpage/">Project</a></div>
+        </div>
+      </article>
+      <article class="publication" id="pub-moca">
+        <div class="publication-media"><a href="images/moca-overview.webp" aria-label="View MOCA assembly overview"><img src="images/moca-assembly.webp" alt="MOCA jointly groups mixed fragments and assembles six objects, with fragments shown in different colors." width="900" height="807" loading="lazy" decoding="async"></a></div>
+        <div class="publication-copy">
+          <p class="paper-meta">In submission · 2026<span class="topic">Assembly reasoning</span></p>
+          <h3>MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow</h3>
+          <p class="authors">Nicolas Dickenmann, Tao Sun, Martin JJ. Bucher, <strong>Jing Zhang</strong>, Iro Armeni</p>
+          <p class="paper-summary">Jointly grouping and assembling mixed fragments from an unknown number of objects, without supplied object counts or anchor fragments.</p>
+          <div class="paper-links"><a href="images/moca-overview.webp">Overview</a></div>
         </div>
       </article>
       <article class="publication" id="pub-crag">
@@ -121,7 +131,7 @@
           <p class="paper-meta">CVPR 2026 <span class="highlight">Highlight</span><span class="topic">Simulation</span></p>
           <h3><a href="https://ai4ce.github.io/wanderland/">Wanderland: Geometrically Grounded Simulation for Open-World Embodied AI</a></h3>
           <p class="authors">Xinhao Liu<sup>*</sup>, Jiaqi Li<sup>*</sup>, Youming Deng, Ruxin Chen, Yingjia Zhang, Yifei Ma, Li Guo, Yiming Li, <strong>Jing Zhang</strong><sup>&dagger;</sup>, Chen Feng<sup>&dagger;</sup></p>
-          <p class="paper-summary">Geometrically grounded simulation built from real environments for open-world embodied AI.</p>
+          <p class="paper-summary">Grounding rendered observations and navigation collision geometry in the same reconstruction for robot simulation and evaluation.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Wanderland_Geometrically_Grounded_Simulation_for_Open-World_Embodied_AI_CVPR_2026_paper.html">Official paper</a><a href="https://arxiv.org/abs/2511.20620">arXiv</a><a href="https://ai4ce.github.io/wanderland/">Project</a><a href="https://github.com/ai4ce/wanderland">Code</a></div>
         </div>
       </article>
@@ -157,20 +167,31 @@
 
     <section id="leadership" aria-labelledby="leadership-title">
       <div class="section-heading"><h2 id="leadership-title">Research Leadership &amp; Funding</h2></div>
+      <p class="section-intro">I developed the research concepts and led proposal writing for NSF-funded DigitizedNYC and Schmidt Sciences-funded Fragmented Legacy.</p>
       <div class="funding-list">
-        <article><span class="role">Co-PI · NSF</span><div><h3><a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2514030&amp;HistoricalAwards=false">DigitizedNYC</a></h3><p>Large-Scale 4D Urban Digital Twin for Embodied AI. Real-world environments for robot simulation, learning, and evaluation.</p><p class="detail">NSF OAC · Award #2514030 · $599,806 total project award</p></div></article>
-        <article><span class="role">Project leadership · Schmidt Sciences</span><div><h3><a href="https://www.schmidtsciences.org/havi-2026-announcement/">Fragmented Legacy</a></h3><p>Turning broken 3D material evidence into testable archaeological hypotheses. A collaboration on reconstructing incomplete objects with AI.</p><p class="detail">Humanities and AI Virtual Institute · $805,556 total project budget over 3 years · <a href="https://www.schmidtsciences.org/havi-2026-announcement/">Funder announcement ↗</a></p></div></article>
+        <article><span class="role">Co-PI · NSF</span><div><h3><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2514030&amp;HistoricalAwards=false">DigitizedNYC</a></h3><p>Building interactive digital twins from real urban environments for reproducible robot learning and evaluation.</p><p class="detail">NSF OAC · Award #2514030 · 2025–2028 · $599,806 total project award</p></div></article>
+        <article><span class="role">Co-PI · Schmidt Sciences</span><div><h3><a href="https://www.schmidtsciences.org/havi-2026-announcement/">Fragmented Legacy</a></h3><p>Combining 3D assembly and generative modeling to reason from incomplete material evidence and help archaeologists test competing hypotheses.</p><p class="detail">Humanities and AI Virtual Institute · 2026–2029 · $800,000 total project award · <a href="https://www.schmidtsciences.org/havi-2026-announcement/">Funder announcement ↗</a></p></div></article>
         <article><span class="role">Co-PI · NYU</span><div><h3>Towards Intelligent Human–Robot Collaborative Assembly with Long Video Understanding</h3><p>Using long-video understanding to support human–robot collaborative assembly.</p><p class="detail">NYU Research and Innovation Seed (RAISE) Grants · 2025–2026 · $14,527 total project award</p></div></article>
-        <article><span class="role">PI · NYU</span><div><h3><a href="https://jingz6676.github.io/fire-webpage/">Functional Dexterous In-Hand Reorientation</a></h3><p>Enabling functional dexterous in-hand reorientation for general-purpose robotic manipulation.</p><p class="detail">NYU Postdoctoral Research and Professional Development Grant · 2025</p></div></article>
+        <article><span class="role">PI · NYU</span><div><h3><a href="https://jingz6676.github.io/fire-webpage/">Functional Dexterous In-Hand Reorientation</a></h3><p>Learning the in-hand reorientation skills needed to place tools in functional grasps for manipulation.</p><p class="detail">NYU Postdoctoral Research and Professional Development Support Grants · 2025–2026 · $2,498 total project award</p></div></article>
       </div>
     </section>
 
     <section id="teaching" aria-labelledby="teaching-title">
       <div class="section-heading"><h2 id="teaching-title">Teaching &amp; Mentoring</h2></div>
+      <p class="section-intro">My teaching connects first-principles reasoning with implementation and experimentation: predict what should happen, test it in code or on a physical system, and revise the explanation when evidence disagrees.</p>
       <div class="teaching-grid">
-        <div><h3 class="minor-heading">Courses at NYU</h3><ul class="courses"><li><span class="course-term">Fall 2026</span><div><a href="rob6013.html">Mathematics for Robotics</a><p>ROB-GY 6013 · Instructor</p></div></li><li><span class="course-term">Fall 2025</span><div>Robot Perception<p>Instructor</p></div></li><li><span class="course-term">Spring 2025</span><div>Robot Vision<p>Co-instructor</p></div></li></ul></div>
-        <div><h3 class="minor-heading">Student research</h3><p>I advise students through <a href="https://engineering.nyu.edu/academics/programs/k12-stem-education/arise">NYU ARISE</a> and the <a href="https://engineering.nyu.edu/research-innovation/student-research/vertically-integrated-projects/vip-teams/nyu-self-drive">NYU Self Drive VIP team</a>.</p><p class="detail">Research mentorship across robotics, perception, and interdisciplinary AI.</p></div>
+        <div><h3 class="minor-heading">Courses at NYU</h3><ul class="courses"><li><span class="course-term">Fall 2026</span><div><a href="rob6013.html">Mathematics for Robotics</a><p>ROB-GY 6013 · Instructor (graduate course)</p></div></li><li><span class="course-term">Fall 2025</span><div>Robot Perception<p>ROB-GY 6203 · Instructor (graduate course)</p></div></li><li><span class="course-term">Spring 2025</span><div>Robot Vision<p>ROB-UY 3203 · Co-instructor (undergraduate course)</p></div></li></ul><p class="detail">At NYU, I have developed graduate lectures and exercises in robotics mathematics and perception, and hands-on undergraduate labs in robot vision.</p></div>
+        <div><h3 class="minor-heading">Research mentorship</h3><p>I mentor undergraduate and graduate researchers toward ownership of research questions, experimental design, and scientific writing.</p><p>Their work includes <a href="#pub-garf">GARF (ICCV 2025)</a>, <a href="#pub-crag">CRAG (ICML 2026)</a>, and <a href="#pub-wanderland">Wanderland (CVPR 2026)</a>.</p><p class="detail">I have also supported early research experiences through <a href="https://engineering.nyu.edu/academics/programs/k12-stem-education/arise">NYU ARISE</a> and the <a href="https://engineering.nyu.edu/research-innovation/student-research/vertically-integrated-projects/vip-teams/nyu-self-drive">NYU Self Drive VIP team</a>.</p></div>
       </div>
+    </section>
+
+    <section id="service" aria-labelledby="service-title">
+      <div class="section-heading"><h2 id="service-title">Community &amp; Service</h2></div>
+      <ul class="news-list">
+        <li><time datetime="2026">2026</time><span>Organizer, CVPR workshops on <a href="https://sint4ch.fbk.eu/">Spatial Intelligence for Cultural Heritage</a> and <a href="https://sites.google.com/nyu.edu/computervisionforscience">Computer Vision for Science</a>.</span></li>
+        <li><time datetime="2025">2025</time><span>Session co-chair, ICRA Visual Perception and Learning and the CVPR Workshop on Spatial Intelligence for Cultural Heritage.</span></li>
+      </ul>
+      <p class="detail">I review for RSS, NeurIPS, ICML, ICLR, CVPR, ECCV, ICCV, and ICRA, and journals including IEEE Transactions on Medical Imaging and IEEE Robotics and Automation Letters.</p>
     </section>
 
     <section id="news" aria-labelledby="news-title">
@@ -186,11 +207,11 @@
 
     <section class="background" aria-labelledby="background-title">
       <h2 id="background-title">Background</h2>
-      <p>Previously, I was a postdoctoral researcher with <a href="https://ai4ce.github.io/">AI4CE</a>, led by <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a>, and the Anthrotopography Lab, led by <a href="https://wp.nyu.edu/faculty-iovita/">Radu Iovita</a>, at NYU. I received my Ph.D. in Photogrammetry and Remote Sensing from Wuhan University in 2023, advised by Bin Luo and Yajun Wang, after completing my B.E. (2017) and M.S. (2019) there.</p>
-      <details><summary>Academic service &amp; selected talks</summary><p>I review for ICRA, CVPR, IEEE Robotics and Automation Letters, Scientific Reports, PLOS, Optics and Lasers in Engineering, Optics Letters, and Optics Express.</p><ul><li>Invited talk, <a href="https://sint4ch.fbk.eu/invited-speakers">CVPR Workshop on Spatial Intelligence for Cultural Heritage</a>, June 2025.</li><li>Invited talk, Paleoanthropology Society Annual Meeting, April 2025.</li><li>Invited talk, NYU Abu Dhabi Institute, January 2025.</li></ul></details>
+      <p>Previously, I was a postdoctoral researcher with <a href="https://ai4ce.github.io/">AI4CE</a>, led by <a href="https://engineering.nyu.edu/faculty/chen-feng">Chen Feng</a>, and the Anthrotopography Lab, led by <a href="https://wp.nyu.edu/faculty-iovita/">Radu Iovita</a>, at NYU. In 2026, I visited the Stanford Robotics Center, hosted by Iro Armeni. I received my Ph.D. in Photogrammetry and Remote Sensing from Wuhan University in 2023, advised by Bin Luo and Yajun Wang, after completing my B.E. (2017) and M.S. (2019) there.</p>
+      <details><summary>Selected invited talks</summary><ul><li><a href="https://voxel51.com/events/advances-in-ai-at-nyu-august-25-2026">Dream to Assembly: Rebuilding the Broken by Imagining the Whole</a>, Voxel51 AI, ML and Computer Vision Meetup, August 2026.</li><li>Learning Generalizable Models for Fragmented Cultural Heritage, <a href="https://sint4ch.fbk.eu/2025-edition/2025-program">CVPR Workshop on Spatial Intelligence for Cultural Heritage</a>, 2025.</li><li>Invited talk, Paleoanthropology Society Annual Meeting, April 2025.</li><li>Invited talk, NYU Abu Dhabi Institute, January 2025.</li></ul></details>
       <p class="personal">Outside research, I enjoy dancing.</p>
     </section>
   </main>
-  <footer><span>© 2026 Jing Zhang</span><span>Updated November 2026 · Original template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a></span></footer>
+  <footer><span>© 2026 Jing Zhang</span><span>Updated December 2026 · Original template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a></span></footer>
 </body>
 </html>
