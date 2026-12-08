@@ -55,8 +55,8 @@
       <div class="section-heading"><h2 id="vision-title">Toward Self-Improving Robots</h2><span class="section-note">Current research &amp; future directions</span></div>
       <p class="section-intro">How can robots use what they can build today to expand what they can build tomorrow? My current work develops two foundations: inferring shapes and assemblies from physical evidence, and learning dexterous tool-use skills.</p>
       <ol class="vision-steps">
-        <li><span class="step-label">01 · Current research</span><h3>Infer shapes and assemblies</h3><p>Reconstruct 3D objects from sparse observations and infer how fragments from incomplete or mixed collections fit together.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
-        <li><span class="step-label">02 · Current research</span><h3>Learn and recover tool-use skills</h3><p>Learn to reorient held tools for use and recover dexterous skills after hardware failures.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
+        <li><span class="step-label">01 · Current research</span><h3>Assembly reasoning and reconstruction</h3><p>Infer object membership and assembled poses from fragments, and reconstruct objects from sparse visual and tactile observations.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
+        <li><span class="step-label">02 · Current research</span><h3>Learn and recover tool-use skills</h3><p>Learn functional in-hand reorientation and recover dexterous manipulation skills under hardware failures.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
         <li><span class="step-label">03 · Future direction</span><h3>Expand what robots can build</h3><p>Combine tool assembly, skill learning, and physical testing to expand what a robot can construct and repair.</p></li>
       </ol>
       <p class="feedback-note">Execution feedback will guide when to revise an assembly, gather more geometric evidence, or adapt a skill.</p>
@@ -71,7 +71,7 @@
           <p class="paper-meta">In submission · 2026<span class="topic">Dexterous manipulation</span></p>
           <h3><a href="https://jingz6676.github.io/defter-website/">Self-Improving Dexterous Manipulation under Hardware Failures</a></h3>
           <p class="authors"><strong>Jing Zhang</strong><sup>*</sup>, Tao Sun<sup>*</sup>, Minghao Wang, Jianhao Zheng, Ludovic Righetti, Chen Feng, Iro Armeni, Shuran Song</p>
-          <p class="paper-summary">Coding agents use rollout feedback to revise motion references and training sampling rules, recovering dexterous tool use under known hardware failures.</p>
+          <p class="paper-summary">Recovering dexterous manipulation skills under known hardware failures with two LLM-based coding agents that adapt the retargeting cost and sampling rule using rollout diagnostics.</p>
           <div class="paper-links"><a href="https://jingz6676.github.io/defter-website/">Project</a></div>
         </div>
       </article>
@@ -81,7 +81,7 @@
           <p class="paper-meta">In submission · 2026<span class="topic">Dexterous manipulation</span></p>
           <h3><a href="https://jingz6676.github.io/fire-webpage/">Functional In-hand Reorientation</a></h3>
           <p class="authors">Sihang Li, Jiashu Yu, Yuhao Gao, Shengtao Yao, Yining Zheng, Boyuan An, Hongyi Chen, Zeyu Jiang, Jitendra Malik, Haozhi Qi<sup>✉</sup>, Chen Feng<sup>✉</sup>, <strong>Jing Zhang</strong><sup>✉</sup></p>
-          <p class="paper-summary">Learning to reorient held tools into functional grasps with a unified policy that transfers from simulation to a real robot without fine-tuning.</p>
+          <p class="paper-summary">Learning functional in-hand reorientation from human demonstrations through a teacher–specialist–generalist framework that distills specialists into a unified, reference-free policy for zero-shot sim-to-real transfer.</p>
           <div class="paper-links"><a href="https://jingz6676.github.io/fire-webpage/">Project</a></div>
         </div>
       </article>
@@ -91,7 +91,7 @@
           <p class="paper-meta">In submission · 2026<span class="topic">Assembly reasoning</span></p>
           <h3>MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow</h3>
           <p class="authors">Nicolas Dickenmann, Tao Sun, Martin JJ. Bucher, <strong>Jing Zhang</strong>, Iro Armeni</p>
-          <p class="paper-summary">Jointly grouping and assembling mixed 3D fragments from an unknown number of objects, without supplied object counts or anchor fragments.</p>
+          <p class="paper-summary">Jointly clustering and assembling fragments from an unknown number of objects using rectified point flow and object-membership prediction, without supplied object counts or anchor fragments.</p>
           <div class="paper-links"><a href="images/moca-overview.webp">Overview</a></div>
         </div>
       </article>
@@ -101,7 +101,7 @@
           <p class="paper-meta">ICML 2026<span class="topic">Assembly reasoning</span></p>
           <h3><a href="https://ai4ce.github.io/CRAG/">CRAG: Can 3D Generative Models Help 3D Assembly?</a></h3>
           <p class="authors">Zeyu Jiang<sup>*</sup>, Sihang Li<sup>*</sup>, Siqi Tan<sup>&dagger;</sup>, Chenyang Xu<sup>&dagger;</sup>, Juexiao Zhang, Julia Galway-Witham, Xue Wang, Scott A. Williams, Radu Iovita, Chen Feng<sup>✉</sup>, <strong>Jing Zhang</strong><sup>✉</sup></p>
-          <p class="paper-summary">Reassembling observed 3D parts while generating plausible complete shapes, including when pieces are missing.</p>
+          <p class="paper-summary">Jointly predicting part poses and generating plausible complete shapes, using part-level structural priors and holistic shape context to assemble objects with missing pieces.</p>
           <div class="paper-links"><a href="https://proceedings.mlr.press/v306/jiang26ab.html">Official paper</a><a href="https://arxiv.org/abs/2602.22629">arXiv</a><a href="https://ai4ce.github.io/CRAG/">Project</a><a href="https://github.com/ai4ce/CRAG">Code</a></div>
         </div>
       </article>
@@ -111,7 +111,7 @@
           <p class="paper-meta">ICCV 2025<span class="topic">Assembly reasoning</span></p>
           <h3><a href="https://ai4ce.github.io/GARF/">GARF: Learning Generalizable 3D Reassembly for Real-World Fractures</a></h3>
           <p class="authors">Sihang Li<sup>*</sup>, Zeyu Jiang<sup>*</sup>, Grace Chen<sup>&dagger;</sup>, Chenyang Xu<sup>&dagger;</sup>, Siqi Tan, Xue Wang, Irving Fang, Kristof Zyskowski, Shannon P. McPherron, Radu Iovita, Chen Feng<sup>✉</sup>, <strong>Jing Zhang</strong><sup>✉</sup></p>
-          <p class="paper-summary">Learning generalizable 3D reassembly for real-world fractures from synthetic training data.</p>
+          <p class="paper-summary">Learning fracture features through fracture-aware pretraining and using flow matching for 6-DoF alignment, enabling 3D reassembly of real-world fractures from synthetic training data.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Li_GARF_Learning_Generalizable_3D_Reassembly_for_Real-World_Fractures_ICCV_2025_paper.html">Official paper</a><a href="https://arxiv.org/abs/2504.05400">arXiv</a><a href="https://ai4ce.github.io/GARF/">Project</a><a href="https://github.com/ai4ce/GARF">Code</a></div>
         </div>
       </article>
@@ -121,7 +121,7 @@
           <p class="paper-meta">ICRA 2025<span class="topic">Robot perception</span></p>
           <h3><a href="https://ai4ce.github.io/FusionSense/">FusionSense: Bridging Common Sense, Vision, and Touch for Robust Sparse-View Reconstruction</a></h3>
           <p class="authors">Irving Fang<sup>*</sup>, Kairui Shi<sup>*</sup>, Xujin He<sup>*</sup>, Siqi Tan, Yifan Wang, Hanwen Zhao, Hung-Jui Huang, Wenzhen Yuan, Chen Feng<sup>✉</sup>, <strong>Jing Zhang</strong><sup>✉</sup></p>
-          <p class="paper-summary">Vision, touch, and common-sense priors for reconstructing objects from sparse observations.</p>
+          <p class="paper-summary">Fusing priors from foundation models with sparse visual and tactile observations, using active touch selection and local geometric optimization for robust 3D reconstruction.</p>
           <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11128188">Official paper</a><a href="https://arxiv.org/abs/2410.08282">arXiv</a><a href="https://ai4ce.github.io/FusionSense/">Project</a><a href="https://github.com/ai4ce/FusionSense">Code</a></div>
         </div>
       </article>
@@ -131,7 +131,7 @@
           <p class="paper-meta">CVPR 2026 <span class="highlight">Highlight</span><span class="topic">Simulation</span></p>
           <h3><a href="https://ai4ce.github.io/wanderland/">Wanderland: Geometrically Grounded Simulation for Open-World Embodied AI</a></h3>
           <p class="authors">Xinhao Liu<sup>*</sup>, Jiaqi Li<sup>*</sup>, Youming Deng, Ruxin Chen, Yingjia Zhang, Yifei Ma, Li Guo, Yiming Li, <strong>Jing Zhang</strong><sup>✉</sup>, Chen Feng<sup>✉</sup></p>
-          <p class="paper-summary">Building simulation environments with rendered views and collision geometry derived from the same metric reconstruction.</p>
+          <p class="paper-summary">A real-to-sim framework combining photorealistic sensor rendering with geometrically grounded interaction for reproducible closed-loop evaluation of embodied navigation in urban environments.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Wanderland_Geometrically_Grounded_Simulation_for_Open-World_Embodied_AI_CVPR_2026_paper.html">Official paper</a><a href="https://arxiv.org/abs/2511.20620">arXiv</a><a href="https://ai4ce.github.io/wanderland/">Project</a><a href="https://github.com/ai4ce/wanderland">Code</a></div>
         </div>
       </article>
@@ -141,7 +141,7 @@
           <p class="paper-meta">CVPR 2025<span class="topic">Robot learning</span></p>
           <h3><a href="https://ai4ce.github.io/CityWalker/">CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos</a></h3>
           <p class="authors">Xinhao Liu<sup>*</sup>, Jintong Li<sup>*</sup>, Yicheng Jiang, Niranjan Sujay, Zhicheng Yang, Juexiao Zhang, John Abanes, <strong>Jing Zhang</strong>, Chen Feng<sup>✉</sup></p>
-          <p class="paper-summary">Learning urban navigation from thousands of hours of human walking and driving videos.</p>
+          <p class="paper-summary">Learning embodied urban navigation from thousands of hours of in-the-wild city walking and driving videos through scalable, data-driven imitation learning.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_CityWalker_Learning_Embodied_Urban_Navigation_from_Web-Scale_Videos_CVPR_2025_paper.html">Official paper</a><a href="https://arxiv.org/abs/2411.17820">arXiv</a><a href="https://ai4ce.github.io/CityWalker/">Project</a><a href="https://github.com/ai4ce/CityWalker">Code</a></div>
         </div>
       </article>
@@ -151,7 +151,7 @@
           <p class="paper-meta">CVPR 2024 <span class="highlight">Highlight</span><span class="topic">AI for science</span></p>
           <h3><a href="https://ai4ce.github.io/LUWA/">LUWA Dataset: Learning Lithic Use-Wear Analysis on Microscopic Images</a></h3>
           <p class="authors"><strong>Jing Zhang</strong><sup>*</sup>, Irving Fang<sup>*</sup>, Hao Wu, Akshat Kaushik, Alice Rodriguez, Hanwen Zhao, Juexiao Zhang, Zhuo Zheng, Radu Iovita<sup>✉</sup>, Chen Feng<sup>✉</sup></p>
-          <p class="paper-summary">An open dataset and benchmark built from controlled tool-use experiments to help interpret wear traces on ancient tools.</p>
+          <p class="paper-summary">An open dataset and benchmark for worked material classification, built from controlled tool-use experiments to help interpret microscopic wear traces on ancient tools.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_LUWA_Dataset_Learning_Lithic_Use-Wear_Analysis_on_Microscopic_Images_CVPR_2024_paper.html">Official paper</a><a href="https://arxiv.org/abs/2403.13171">arXiv</a><a href="https://ai4ce.github.io/LUWA/">Project</a><a href="https://github.com/ai4ce/LUWA">Code</a></div>
         </div>
       </article>
