@@ -57,7 +57,9 @@ section { margin: 0 0 58px; }
 #pub-defter video, #pub-fire video { aspect-ratio: 1 / 1; object-fit: cover; }
 #pub-defter video { object-position: 70% center; }
 #pub-fire video { object-position: 65% center; }
-#pub-moca img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
+#pub-moca .moca-preview { display: flex; align-items: center; overflow: hidden; width: 100%; max-width: 340px; margin-inline: auto; aspect-ratio: 1 / 1; background: #fff; border-radius: 5px; }
+/* The source contains baseline / MOCA / ground truth; show only the middle panel. */
+#pub-moca .moca-preview video { flex: none; width: 300%; max-width: none; height: auto; aspect-ratio: auto; transform: translateX(-33.333333%); background: #fff; border-radius: 0; filter: saturate(.7); opacity: .78; }
 #pub-wanderland video { aspect-ratio: 1 / 1; object-fit: cover; }
 .publication h3 { font-size: 17px; margin-bottom: 8px; }
 .publication h3 a { color: var(--ink); }
