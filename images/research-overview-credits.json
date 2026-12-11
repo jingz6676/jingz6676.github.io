@@ -1,0 +1,16 @@
+{
+  "Figure 1": "Conceptual overview; the mixed part input and assembled scissors are illustrations based on existing source geometry, not quantitative model outputs.",
+  "Wrench attribution": "Wrench by Arturs (Sketchfab), CC BY 4.0; part annotations from PartNeXt (Wang et al., NeurIPS 2025). Existing separated component renders are reused.",
+  "Wrench source": "https://sketchfab.com/3d-models/wrench-11b0a21217a44ff080bd9c93d43c4183",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "Scissors provenance": "Original scissors component asset records are retained in output/slides/figure1-assets/PartNeXt/scissors-v11/; all original geometry and component images were retained.",
+  "Editable source": "Figure 1 PPTX retains native text, panels, icons, arrows, cropping and image effects; the new prospective concept illustrations are embedded raster assets.",
+  "Future Research illustrations": "Prospective concept illustrations, not experimental results. All three stages use the same XHand DexUMI-inspired wearable interface, with open finger sleeves, straps, side thumb linkage, wrist electronics and wiring. A Wuji Hand 2.2 with glove assembles the interface; a human wearing the interface demonstrates mounting a clip-on module; the robot applies the learned skill to attach the module. A translucent upgraded interface beside the first stage represents the next-cycle assembly target. Illustrations were generated and edited with the built-in image tool using real hardware appearance references.",
+  "Wuji Hand 2.2 reference": "https://github.com/wuji-technology/wuji-description",
+  "Wuji license": "MIT; Copyright (c) 2025 Wuji Technology. Full license retained with figure assets.",
+  "DexUMI reference": "https://dex-umi.github.io/ ; https://dex-umi.github.io/tutorial/hardware.html ; https://dex-umi.github.io/tutorial/images/xhand_model.png ; https://dex-umi.github.io/tutorial/images/xhand_connection.jpg",
+  "Experimental photographs": "FIRE and DEFTer source RGB pixels retained within foreground masks. Background intensity and rectangular edge alpha are adjusted for legibility. DEFTer tabletop and contact evidence retained. No generative edits are used for experimental photographs.",
+  "Native scissors display effects": "Original mixed and assembled component RGB assets retained; native picture brightness -7%, contrast +18%, alpha 100%. Whole appearance uses brightness -5%, contrast +8%, alpha 70%. These are explanatory visual styles, not model-confidence values.",
+  "Human demonstration illustration": "The human wearing pose is based on an official DexUMI video frame at 49.5 seconds. The orange clip-on module, mounting fixture, insertion guides and proposed assembly action were added as conceptual illustrations; this is not the task performed in the source video.",
+  "Opacity semantics": "The upgraded interface to the left of the stage-one assembly scene is translucent to indicate a proposed next-cycle target, not a measured result or confidence score. The return arrow points to this left-side target. Other future-stage objects remain opaque."
+}

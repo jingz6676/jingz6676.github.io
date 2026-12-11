@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jing Zhang | Robotics &amp; Self-Improving Robots</title>
+  <title>Jing Zhang | Robotics &amp; Dexterous Manipulation</title>
   <meta name="author" content="Jing Zhang">
-  <meta name="description" content="Jing Zhang, Faculty Fellow at NYU CREO. Research in assembly reasoning, dexterous tool use, and skill adaptation toward robots that build and repair.">
-  <meta property="og:title" content="Jing Zhang | Self-Improving Robots">
-  <meta property="og:description" content="Assembly reasoning, dexterous tool use, and adaptation toward robots that build and repair. Faculty Fellow at NYU CREO.">
+  <meta name="description" content="Jing Zhang, Faculty Fellow at NYU CREO. Object assembly and dexterous manipulation toward robots that build and repair other robots.">
+  <meta property="og:title" content="Jing Zhang | Robots That Build and Repair Robots">
+  <meta property="og:description" content="Object assembly and dexterous manipulation toward robots that build and repair other robots. Faculty Fellow at NYU CREO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jingz6676.github.io/">
   <meta property="og:image" content="https://jingz6676.github.io/images/portrait4.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://jingz6676.github.io/">
   <link rel="icon" href="images/favicon/ballerina.ico">
-  <link rel="stylesheet" href="homepage.css?v=20261207-research">
+  <link rel="stylesheet" href="homepage.css?v=20261211-purple-rs">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,10 +30,10 @@
       <div class="hero-copy">
         <p class="eyebrow">Robotics · NYU CREO</p>
         <h1 id="name">Jing Zhang <span lang="zh">张婧</span></h1>
-        <p class="research-title">Self-Improving Robots</p>
-        <p class="research-subtitle">Assembly, dexterous tool use, and adaptation.</p>
-        <p>I am a Faculty Fellow at <a href="https://robotics.engineering.nyu.edu/author/jing-zhang/">NYU’s Center for Robotics and Embodied Intelligence (CREO)</a>. My research focuses on assembly and dexterous manipulation: reasoning about how parts fit together, learning to use tools, and recovering tool-use skills after hardware failures.</p>
-        <p>I aim to connect these capabilities in a cycle where robots assemble tools, learn to use them, and use those tools to make further assembly possible. My long-term goal is to enable <strong>robots to build and repair other robots</strong>, with each generation inheriting and improving the tools and skills needed for the next build.</p>
+        <p class="research-title">Toward Robots That <span class="keep-phrase">Build and Repair Robots</span></p>
+        <p class="research-subtitle">Object assembly and dexterous manipulation.</p>
+        <p>I am a Faculty Fellow at <a href="https://robotics.engineering.nyu.edu/author/jing-zhang/">NYU’s Center for Robotics and Embodied Intelligence (CREO)</a>. My expertise is in <strong>object assembly and dexterous manipulation</strong>. I study how robots can expand their physical capabilities through structural reasoning and dexterous manipulation.</p>
+        <p>My long-term goal is <strong>robots that can build and repair other robots</strong>. Repair would restore lost capabilities, while building the next generation of more capable robots would enable previously infeasible tasks. Together, these abilities could sustain capability growth across generations.</p>
         <p class="job-market">I am on the faculty job market in robotics and embodied AI.</p>
         <div class="profile-links" aria-label="Contact and profiles">
           <a href="mailto:z.jing@nyu.edu">Email</a>
@@ -52,14 +52,19 @@
     </section>
 
     <section id="research" class="vision" aria-labelledby="vision-title">
-      <div class="section-heading"><h2 id="vision-title">Toward Self-Improving Robots</h2><span class="section-note">Current research &amp; future directions</span></div>
-      <p class="section-intro">How can robots use what they can build today to expand what they can build tomorrow? My current work develops two foundations: inferring shapes and assemblies from physical evidence, and learning dexterous tool-use skills.</p>
+      <div class="section-heading"><h2 id="vision-title">Research Overview</h2><span class="section-note">Current research &amp; future directions</span></div>
+      <p class="section-intro"><strong>My main research question is: How can robots assemble structures and learn dexterous skills to expand what they can build next?</strong></p>
+      <figure class="research-figure">
+        <a href="images/research-overview-20261211.png" target="_blank" rel="noopener" aria-label="Open the full-size research overview"><img src="images/research-overview-20261211.png" width="2881" height="1313" alt="Current research connects structural reasoning for object reassembly with dexterous tool use and recovery after hardware failures. The proposed cycle assembles demonstration interfaces, collects human demonstrations, and learns skills that enable new assemblies, toward robots that build and repair other robots." loading="lazy" decoding="async"></a>
+        <figcaption>Current research and proposed recursive capability creation. <a href="images/research-overview-20261211.pdf" target="_blank" rel="noopener">View full-size figure ↗</a></figcaption>
+      </figure>
       <ol class="vision-steps">
-        <li><span class="step-label">01 · Current research</span><h3>Assembly reasoning and reconstruction</h3><p>Infer object membership and assembled poses from fragments, and reconstruct objects from sparse visual and tactile observations.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
-        <li><span class="step-label">02 · Current research</span><h3>Learn and recover tool-use skills</h3><p>Learn functional in-hand reorientation and recover dexterous manipulation skills under hardware failures.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
-        <li><span class="step-label">03 · Future direction</span><h3>Expand what robots can build</h3><p>Combine tool assembly, skill learning, and physical testing to expand what a robot can construct and repair.</p></li>
+        <li><span class="step-label">Thrust 1 · Current research</span><h3>Structural Reasoning for Object Reassembly</h3><p>Infer which fragments belong together and how they fit to form an object. Whole-shape context helps resolve ambiguous alignments and infer missing parts; visual and tactile observations support reconstruction and assembly.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
+        <li><span class="step-label">Thrust 2 · Current research</span><h3>Learning and Recovering Dexterous Manipulation Skills</h3><p>Train robot hands to reorient held tools into functional grasps and recover tool-use skills when hardware failures invalidate demonstrated contacts but leave the task feasible.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
+        <li><span class="step-label">Future research</span><h3>Recursive Capability Creation</h3><p>I will study whether robots can assemble demonstration interfaces, learn dexterous skills from human demonstrations, and use those skills to assemble tools or robot components they could not build before. This tests whether capabilities acquired in one cycle expand what robots can build in the next.</p></li>
       </ol>
-      <p class="feedback-note">Execution feedback will guide when to revise an assembly, gather more geometric evidence, or adapt a skill.</p>
+      <p class="feedback-note">Robots would use physical feedback to decide whether to revise a design, refine the simulation, or adapt a skill.</p>
+      <details class="figure-credits"><summary>Figure credits</summary><p>Future-research scenes are conceptual illustrations. Wrench model by <a href="https://sketchfab.com/3d-models/wrench-11b0a21217a44ff080bd9c93d43c4183">Arturs</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), with component annotations from PartNeXt. Hardware references: <a href="https://dex-umi.github.io/">DexUMI</a> and <a href="https://github.com/wuji-technology/wuji-description">Wuji Hand 2.2</a> (<a href="images/WUJI-LICENSE.txt">MIT license</a>). <a href="images/research-overview-credits.json">Full figure credits and adaptation notes</a>.</p></details>
     </section>
 
     <section id="publications" aria-labelledby="publications-title">
@@ -167,7 +172,7 @@
 
     <section id="leadership" aria-labelledby="leadership-title">
       <div class="section-heading"><h2 id="leadership-title">Research Leadership &amp; Funding</h2></div>
-      <p class="section-intro">I developed the research concepts and led proposal writing for NSF-funded DigitizedNYC and Schmidt Sciences-funded Fragmented Legacy.</p>
+      <p class="section-intro">At NYU CREO, I lead center-level grant proposal development with a team of five core principal investigators. I developed the research concepts and led proposal writing for NSF-funded DigitizedNYC and Schmidt Sciences-funded Fragmented Legacy.</p>
       <div class="funding-list">
         <article><span class="role">Co-PI · NSF</span><div><h3><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2514030&amp;HistoricalAwards=false">DigitizedNYC</a></h3><p>Building an interactive 4D digital twin of New York City for reproducible robot learning and evaluation.</p><p class="detail">NSF OAC · Award #2514030 · 2025–2028 · $599,806 total project award</p></div></article>
         <article><span class="role">Co-PI · Schmidt Sciences</span><div><h3><a href="https://www.schmidtsciences.org/havi-2026-announcement/">Fragmented Legacy</a></h3><p>Combining 3D assembly and generative modeling to reason from incomplete material evidence and help archaeologists test competing hypotheses.</p><p class="detail">Humanities and AI Virtual Institute · 2026–2029 · $800,000 award · <a href="https://www.schmidtsciences.org/havi-2026-announcement/">Funder announcement ↗</a></p></div></article>
