@@ -14,12 +14,11 @@
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://jingz6676.github.io/">
   <link rel="icon" href="images/favicon/ballerina.ico">
-  <link rel="stylesheet" href="homepage.css?v=20261211-purple-rs">
+  <link rel="stylesheet" href="homepage.css?v=20261211-green-clean">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="#about">Jing Zhang</a>
     <nav aria-label="Main navigation">
       <a href="#research">Research</a><a href="#publications">Publications</a><a href="#coverage">Coverage</a><a href="#leadership">Leadership</a><a href="#teaching">Teaching</a>
     </nav>
@@ -28,7 +27,6 @@
   <main id="main">
     <section class="hero" id="about" aria-labelledby="name">
       <div class="hero-copy">
-        <p class="eyebrow">Robotics · NYU CREO</p>
         <h1 id="name">Jing Zhang <span lang="zh">张婧</span></h1>
         <p class="research-title">Toward Robots That <span class="keep-phrase">Build and Repair Robots</span></p>
         <p class="research-subtitle">Object assembly and dexterous manipulation.</p>
@@ -52,19 +50,18 @@
     </section>
 
     <section id="research" class="vision" aria-labelledby="vision-title">
-      <div class="section-heading"><h2 id="vision-title">Research Overview</h2><span class="section-note">Current research &amp; future directions</span></div>
-      <p class="section-intro"><strong>My main research question is: How can robots assemble structures and learn dexterous skills to expand what they can build next?</strong></p>
+      <div class="section-heading"><h2 id="vision-title">Research Overview</h2></div>
+      <p class="section-intro"><strong>How can robots assemble structures and learn dexterous skills to expand what they can build next?</strong></p>
       <figure class="research-figure">
         <a href="images/research-overview-20261211.png" target="_blank" rel="noopener" aria-label="Open the full-size research overview"><img src="images/research-overview-20261211.png" width="2881" height="1313" alt="Current research connects structural reasoning for object reassembly with dexterous tool use and recovery after hardware failures. The proposed cycle assembles demonstration interfaces, collects human demonstrations, and learns skills that enable new assemblies, toward robots that build and repair other robots." loading="lazy" decoding="async"></a>
         <figcaption>Current research and proposed recursive capability creation. <a href="images/research-overview-20261211.pdf" target="_blank" rel="noopener">View full-size figure ↗</a></figcaption>
       </figure>
       <ol class="vision-steps">
-        <li><span class="step-label">Thrust 1 · Current research</span><h3>Structural Reasoning for Object Reassembly</h3><p>Infer which fragments belong together and how they fit to form an object. Whole-shape context helps resolve ambiguous alignments and infer missing parts; visual and tactile observations support reconstruction and assembly.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
-        <li><span class="step-label">Thrust 2 · Current research</span><h3>Learning and Recovering Dexterous Manipulation Skills</h3><p>Train robot hands to reorient held tools into functional grasps and recover tool-use skills when hardware failures invalidate demonstrated contacts but leave the task feasible.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
-        <li><span class="step-label">Future research</span><h3>Recursive Capability Creation</h3><p>I will study whether robots can assemble demonstration interfaces, learn dexterous skills from human demonstrations, and use those skills to assemble tools or robot components they could not build before. This tests whether capabilities acquired in one cycle expand what robots can build in the next.</p></li>
+        <li><span class="step-label">Thrust 1 · Current research</span><h3>Structural Reasoning for Object Reassembly</h3><p>Infer how fragments fit together, complete missing geometry, and reconstruct objects using vision and touch.</p><a href="#pub-garf">GARF</a><span class="link-divider"> / </span><a href="#pub-crag">CRAG</a><span class="link-divider"> / </span><a href="#pub-moca">MOCA</a><span class="link-divider"> / </span><a href="#pub-fusionsense">FusionSense</a></li>
+        <li><span class="step-label">Thrust 2 · Current research</span><h3>Learning and Recovering Dexterous Manipulation Skills</h3><p>Reorient tools into functional grasps and recover feasible tool-use skills after hardware failures.</p><a href="#pub-fire">FIRE</a><span class="link-divider"> / </span><a href="#pub-defter">DEFTer</a></li>
+        <li><span class="step-label">Future research</span><h3>Recursive Capability Creation</h3><p>Study whether robots can build demonstration interfaces, learn dexterous skills from people, and use those skills to build new tools and robot components.</p></li>
       </ol>
       <p class="feedback-note">Robots would use physical feedback to decide whether to revise a design, refine the simulation, or adapt a skill.</p>
-      <details class="figure-credits"><summary>Figure credits</summary><p>Future-research scenes are conceptual illustrations. Wrench model by <a href="https://sketchfab.com/3d-models/wrench-11b0a21217a44ff080bd9c93d43c4183">Arturs</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), with component annotations from PartNeXt. Hardware references: <a href="https://dex-umi.github.io/">DexUMI</a> and <a href="https://github.com/wuji-technology/wuji-description">Wuji Hand 2.2</a> (<a href="images/WUJI-LICENSE.txt">MIT license</a>). <a href="images/research-overview-credits.json">Full figure credits and adaptation notes</a>.</p></details>
     </section>
 
     <section id="publications" aria-labelledby="publications-title">
@@ -97,7 +94,7 @@
           <h3>MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow</h3>
           <p class="authors">Nicolas Dickenmann, Tao Sun, Martin JJ. Bucher, <strong>Jing Zhang</strong>, Iro Armeni</p>
           <p class="paper-summary">Reassembling multiple objects from a mixed pile of fragments, without a supplied object count or anchor fragment.</p>
-          <div class="paper-links"><a href="https://arxiv.org/abs/2612.13582">Paper</a><a href="https://moca-assembly.github.io/">Project page</a><a href="images/moca-overview.webp">Overview</a></div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2612.13582">Paper</a><a href="https://moca-assembly.github.io/">Project</a></div>
         </div>
       </article>
       <article class="publication" id="pub-crag">
