@@ -1,0 +1,30 @@
+{
+  "title": "MOCA: scattered fragments to predicted assembly",
+  "created": "2026-12-11",
+  "code_repository": "https://github.com/GradientSpaces/MOCA",
+  "code_commit": "5824a9cacf86f0bcc84620479c0c9a1a9693cc8d",
+  "shape_vae_repository": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+  "shape_vae_commit": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+  "checkpoint": "https://huggingface.co/gradient-spaces/MOCA/blob/main/MOCA_base.ckpt",
+  "example": "examples/collection_1",
+  "paper_scene": 874,
+  "seed": 0,
+  "sampling_steps": 50,
+  "fragments": 20,
+  "predicted_objects": 6,
+  "source_geometry": "Breaking Bad Everyday fragment meshes distributed with the MOCA example.",
+  "source_notice": "https://github.com/GradientSpaces/MOCA/blob/main/NOTICE.md",
+  "dataset_credit": "Sellan et al., Breaking Bad, NeurIPS 2022 Datasets and Benchmarks; https://breaking-bad-dataset.github.io",
+  "rendering": "Intermediate rigid fragment poses are fitted to captured MOCA flow coordinates. Group layout follows the official demo. For presentation, an initial scatter offset decays to zero, early poses receive floor clearance, and the camera smoothly reframes. Final geometry, predicted groups and final relative fragment poses are preserved; no ground-truth poses are used.",
+  "colors": "Pastel color per predicted group, with subtle per-fragment shading.",
+  "duration_seconds": 9,
+  "fps": 30,
+  "resolution": [
+    768,
+    768
+  ],
+  "final_pose_export_max_abs_error": 1.2963755352646267e-05,
+  "result_sha256": "0e8b17305498d1046208a5f41621010b3d057b15f8738d99061f7c6eb2162bb5",
+  "sampling_trace_sha256": "e49345d55c94289730a9070ab609b24b00bdf87702f1501ca3b886d6f8f6dbdd",
+  "video_sha256": "e69e076d5d26d1992bd019897941f62ec2ae894419d95924c434fc3816309510"
+}
